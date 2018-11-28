@@ -7,10 +7,10 @@ There are a few RealSelf specifics.
 
 After completing the general instructions, do the following
 
-1. stop the docker instance (<ctrl> + c)
+1. stop the docker instance (&lt;ctrl&gt; + c)
 2. update `PORT` value in `my.env` to `8087`
-3. update the Okta app to point to `https://localhost:8087/admin`
-4. a more detailed instructions of setting up a Okta sandbox can be found on JIRA: ORGANIC-468. If the ticket is done, you might able to skip the steps.
+3. update the Okta app redirect-url to point to `https://localhost:8087/admin` etc
+4. a more detail instructions of setting up a Okta sandbox can be found on JIRA: ORGANIC-468. If the ticket is done, you might able to skip the steps.
 5. `my-netlify-cms` in the general instructions maps to `https://github.com/RealSelf/content-cms` for us
 6. See https://github.com/RealSelf/content-cms/pull/5 for sign-in integration
 7. run `git-gateway` with this command instead:
