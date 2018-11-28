@@ -17,7 +17,7 @@ After completing the general instructions, do the following
     `docker run --rm --env-file my.env --net localdev -p 127.0.0.1:8087:8087 --expose 8087 -ti --name netlify-git-gateway "netlify/git-gateway:latest"`
 
 ### Develop, Build and Run `git-gateway`
-1. Follow instructions 1 - 10 in previous "Running `git-gateway`" section of the README.md file
+1. Follow instructions [Running git-gateway Locally](#running-git-gateway-locally) above
 
 2. Run these commands once:
     ```
